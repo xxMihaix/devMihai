@@ -1,400 +1,146 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hi,I am devMihai, we build modern websites using HTML, CSS, and JavaScript. Explore my projects, experiments, and tutorials about web development.">
-    <!-- Keywords (not crucial, but can help a bit) -->
-    <meta name="keywords" content="web development, web developer, html, css, javascript, projects, portfolio, front-end, programming">
-    <!-- Author -->
-    <meta name="author" content="DMA">
-    <!-- Open Graph for social media -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mihai — Portfolio</title>
+  <meta name="description" content="Mihai's portfolio: a map of every website I've built, from the newest to the very first one.">
+  <meta name="author" content="Mihai">
+  <meta name="theme-color" content="#06060a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2306060a'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='38' fill='%23fff'%3Em%3C/text%3E%3Ccircle cx='50' cy='46' r='5' fill='%238b5cf6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 
-    <title>devMihai</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
-</head>
-
-<body>
-  <script>
-(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=()=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="pvbTRIC2vLZSn26e-xf_I";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
-</script>
-  <div class="bodyy" id="bdy"></div>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-K2ZV0JRYBH"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
+    function gtag(){ dataLayer.push(arguments); }
     gtag('js', new Date());
-
     gtag('config', 'G-K2ZV0JRYBH');
   </script>
+</head>
 
-<div id="all-analytic-container">
-  <div id="analytic-container">
-    <p id="analytic-title">Google Analytics</p>
-    <img src="Images/GoogleAnalytics.png">
-    <button id="close">Close</button>
-  </div>
-</div>
-<div id="pc-navbar">
-  <div id="logo-container">
-    <div class="logoc">
-      <p class="dma">devMihai</p>
-    </div>
-  </div>
-  <ul>
-    <li><button id="acasa1" class="nv-btn" data-target="inv-nav1">Home</button></li>
-    <li><button id="desprenoi1" class="nv-btn" data-target="cont">About Us</button></li>
-    <li><button id="btn" class="nv-btn" data-target="project-tit"><span
-          style="color: rgb(10, 155, 238);">Projects</span></button></li>
-    <li><button id="contact1" class="nv-btn" data-target="--">Contact</button></li>
-  </ul>
-</div>
-<div id="mobile-navbar">
-  <div id="logo-container2">
-    <div class="logoc">
-      <p class="dma">devMihai</p>
-    </div>
-  </div>
-  <img src="Images/menu.svg" id="menu">
-</div>
-<!-- Navbar -->
-<div class="header-container" id="acasa">
-  <!-- Video ca fundal -->
-  <video src="Images/heroVid.mp4" video.playbackRate=0.2; class="video" autoplay muted loop playsinline></video>
+<body class="is-loading">
 
-  <!-- Text și butoane peste video -->
-  <div class="principal-text">
-    <p class="title-prin">devMihai Presents</p>
-    <p class="descriptionn">Vision, innovation and results – all in one team!</p>
-    <div class="buttons-go">
-      <button id="desprenoi3">About Us <span>↗</span></button>
-      <button id="contact3">Contact <span>↗</span></button>
-    </div>
-  </div>
-</div>
-
-<div id="dropdown-container">
-  <div class="el"><button id="acasa2" class="nv-btn" data-target="mobile-hero">Home</button></div>
-  <div class="el"><button id="desprenoi2" class="nv-btn" data-target="cont">About Us</button></div>
-  <div class="el"><button class="nv-btn" data-target="project-tit"><span
-        style="color: rgb(10, 155, 238);">Projects</span></button></div>
-  <div class="el"><button id="contact2" class="nv-btn" data-target="all-contact-container">Contact</button></div>
-</div>
-
-
-<div class="wrapper hidden">
-  <div class="item item1">#devMihai</div>
-  <div class="item item2">#Designer</div>
-  <div class="item item3">#Frontend</div>
-  <div class="item item4">#Developer</div>
-  <div class="item item5">#Backend</div>
-  <div class="item item6">#Freelancer</div>
-  <div class="item item7">#Architect</div>
-  <div class="item item8">#Engineer</div>
-</div>
-
-<!-- DESPRE NOI -->
-<p class="titlle hidden">About Us</p>
-<div class="center-all hidden" id="center-all1">
-  <div class="section" id="section1">
-    <div class="content">
-      <div class="sec1">
-        <p class="tit">We dedicate ourselves to each project to make it memorable!</p>
-        <iframe id="yt-video" src="https://www.youtube.com/embed/sIOg6IUgfwM" title="YouTube video player" frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-        </iframe>
-        </div>
-      <div class="sec2">
-        <div class="img-sec">
-          <div id="analytic" class="container-img-1"></div>
-          <div class="container-img-2"><a
-              onclick="alert('Unable to see the map')"><button
-                id="see-map">Map <span> ↗</span></button></a></div>
-        </div>
-        <div class="text-us">We handle both static, fast and efficient websites, as well as dynamic, complex and interactive platforms — all so that your online image reflects the professionalism and identity of your business.<br><br>
-          We are a young and passionate team
-of IT, specialized in the creation and maintenance of websites,
-adapted to the needs of each client.
-        </div>
+  <!-- ============ LOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__name">
+        <span style="--i:0">m</span><span style="--i:1">i</span><span style="--i:2">h</span><span style="--i:3">a</span><span style="--i:4">i</span><span style="--i:5">i</span><span class="dot" style="--i:6">.</span>
+      </div>
+      <div class="loader__bar"><i id="loaderBar"></i></div>
+      <div class="loader__meta">
+        <span id="loaderText">Drawing the map</span>
+        <span id="loaderCount">000</span>
       </div>
     </div>
   </div>
-</div>
 
+  <!-- ============ BACKGROUND ============ -->
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="orb orb--1" aria-hidden="true"></div>
+  <div class="orb orb--2" aria-hidden="true"></div>
+  <div class="orb orb--3" aria-hidden="true"></div>
+  <div class="cursor-glow" id="glow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
 
-    <div id="cont" class="hidden">
-  <p id="languages">Languages:</p>
-  <div id="wrapper">
-    <i id="leftBtn" class="fa-solid fa-angle-left"></i>
-    <ul id="carousel">
-      <li class="card">
-        <div class="img-container">
-          <img src="Images/html.jpg" class="imagess" />
+  <!-- ============ HEADER ============ -->
+  <header class="top">
+    <a href="#" class="logo">mihaii<span>.</span></a>
+    <nav class="top__nav">
+      <a href="#about">About me</a>
+      <a href="#map">The map</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <p class="hero__eyebrow fade" style="--d:0">Hi, I'm Mihai</p>
+
+      <h1 class="hero__title">
+        <span class="line"><span class="word" style="--d:1">Let's</span> <span class="word" style="--d:2">talk</span></span>
+        <span class="line">
+          <span class="word" style="--d:3">
+            <span class="rotator" id="rotator">
+              <span class="is-active">my portfolio.</span>
+              <span>about me.</span>
+              <span>the map.</span>
+            </span>
+          </span>
+        </span>
+      </h1>
+
+      <p class="hero__sub fade" style="--d:4">Eleven websites, one road. Scroll down and follow the map, from the newest build back to where it all started.</p>
+
+      <a href="#about" class="scroll-cue fade" style="--d:5">
+        <span class="mouse"><i></i></span>
+        <span>Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <span class="kicker">About me</span>
+      <p class="about__text" id="aboutText">I'm Mihai. I design and build websites for creators, small businesses, non-profits and my own games. Every project taught me something new, and every one of them is a stop on the map below.</p>
+
+      <div class="stats">
+        <div class="stat reveal">
+          <strong data-count="11">0</strong>
+          <span>websites built</span>
         </div>
-        <p class="title">HTML</p>
-        <p class="description">It is the fundamental language used to structure the content of a web page, defining elements such as titles, text, images, and links.</p>
-        <button id="btnn1">Info <span>↗</span></button>
-      </li>
-      <li class="card">
-        <div class="img-container">
-          <img src="Images/css.jpg" class="imagess" />
+        <div class="stat reveal">
+          <strong data-count="2">0</strong>
+          <span>years on the road</span>
         </div>
-        <p class="title">CSS</p>
-        <p class="description">It allows styling of HTML elements and controls the visual appearance of the website, including colors, fonts, layout, and graphic effects.</p>
-        <button id="btnn2">Info <span>↗</span></button>
-      </li>
-      <li class="card">
-        <div class="img-container">
-          <img src="Images/js.jpg" class="imagess" />
+        <div class="stat reveal">
+          <strong data-count="1">0</strong>
+          <span>map to follow</span>
         </div>
-        <p class="title">JavaScript</p>
-        <p class="description">A programming language that adds interactivity to web pages, allowing dynamic actions and real-time content updates.</p>
-        <button id="btnn3">Info <span>↗</span></button>
-      </li>
-      <li class="card">
-        <div class="img-container">
-          <img src="Images/node.jpg" class="imagess" />
-        </div>
-        <p class="title">Node.js</p>
-        <p class="description">A runtime environment that allows JavaScript to run on the server side, enabling fast, scalable, and efficient backend development.</p>
-        <button id="btnn4">Info <span>↗</span></button>
-      </li>
-      <li class="card">
-        <div class="img-container">
-          <img src="Images/express.jpg" class="imagess" />
-        </div>
-        <p class="title">Express.js</p>
-        <p class="description">A lightweight web framework for Node.js that simplifies building APIs and server-side applications with powerful routing and middleware features.</p>
-        <button id="btnn5">Info <span>↗</span></button>
-      </li>
-      <li class="card">
-        <div class="img-container">
-          <img src="Images/mongodb.png" class="imagess" />
-        </div>
-        <p class="title">MongoDB</p>
-        <p class="description">A database that stores data in flexible, JSON-type documents, facilitating the management of large, unstructured, and constantly evolving data sets.</p>
-        <button id="btnn6">Info <span>↗</span></button>
-      </li>
-
-      <!--
-      <li class="card">
-        <div class="img-container">
-          <img src="Images/php.jpg" class="imagess" />
-        </div>
-        <p class="title">PHP</p>
-        <p class="description">A server-side programming language used for generating dynamic content and interacting with databases in web applications.</p>
-        <button id="btnn7">Info <span>↗</span></button>
-      </li>
-      <li class="card">
-        <div class="img-container">
-          <img src="Images/mysql.jpg" class="imagess" />
-        </div>
-        <p class="title">MySql</p>
-        <p class="description">A relational database management system used to efficiently store and organize a website's data.</p>
-        <button id="btnn8">Info <span>↗</span></button>
-      </li>
-    -->
-    </ul>
-    <i id="rightBtn" class="fa-solid fa-angle-right"></i>
-  </div>
-</div>
-
-<div class="wrapper hidden">
-        <div class="item item1">#devMihai</div>
-        <div class="item item2">#Designer</div>
-        <div class="item item3">#Frontend</div>
-        <div class="item item4">#Developer</div>
-        <div class="item item5">#Backend</div>
-        <div class="item item6">#Freelancer</div>
-        <div class="item item7">#Architect</div>
-        <div class="item item8">#Engineer</div>
-    </div>
-
-
-<!-- PROIECTE -->
-        <p class="proj-title hidden" id="project-tit">Our clients:</p>
-        <div class="center-all hidden" id="center-all2">
-            <div class="section" id="section2">
-                <div class="content project-container-all" id="project-container-all">
-
-                </div>
-                <div class="show">
-                    <button id="show-btn" class="show-btn">Show More</button>
-                </div>
-            </div>
-        </div>
-<!-- Q&A -->
-
-<div class="cont-questions hidden">
-  <p class="quest-title">Frequently Asked Questions:</p>
-  <!-- Question 1 -->
-  <div class="quest-container">
-    <div class="quest-question">
-      <p class="text-question">Why choose us?</p>
-    </div>
-    <div class="quest-answer">
-      <p class="text-answer">100% customized solutions, no generic templates.<br>
-        Fast delivery and transparent communication throughout the project.<br>
-        Focus on real performance: the site is not just beautiful, but optimized for speed, SEO and conversions.<br>
-        Post-launch support: we don't leave you alone after the site is live.</p>
-    </div>
-  </div>
-  <!-- Question 2 -->
-  <div class="quest-container">
-    <div class="quest-question">
-      <p class="text-question">How long does it take to make a website?</p>
-    </div>
-    <div class="quest-answer">
-      <p class="text-answer">Simple project (e.g. presentation page): ~ 3-5 business days.<br>
-        Presentation site with a few pages (e.g. "About", "Services", "Contact"): ~ 7-10 days.<br>
-        Online store or website with complex functionalities: ~ 10-15 business days (maybe longer depending on requirements).<br>
-        Important: we will establish the concrete calendar after we define together the project structure and requirements.</p>
-    </div>
-  </div>
-  <!-- Question 3 -->
-<div class="quest-container">
-  <div class="quest-question">
-    <p class="text-question">How much does a website cost and what do we offer?</p>
-  </div>
-  <div class="quest-answer">
-    <p class="text-answer">
-      Basic package starting from €480.<br>
-      What’s included: custom and responsive design, basic SEO optimization, security, contact element integration,
-      post-delivery support.<br>
-      Additional functionalities (online store, booking system, API integrations, etc.) are priced separately — we
-      provide a clear quote after reviewing the specifications.<br>
-      No hidden costs: you’ll receive a transparent estimate before the project starts.
-    </p>
-  </div>
-</div>
-
-<!-- Question 4 -->
-<div class="quest-container">
-  <div class="quest-question">
-    <p class="text-question">How many clients do we currently have?</p>
-  </div>
-  <div class="quest-answer">
-    <p class="text-answer">
-      We have worked with over 5 satisfied clients from various fields
-      — small entrepreneurs, startups, and medium-sized businesses.<br>
-      We continue to grow our portfolio and deliver concrete results for every client.<br>
-      Upon request, we can present case studies or testimonials so you can clearly see what we’ve achieved.
-    </p>
-  </div>
-</div>
-
-</div>
-
-<!-- CONTACT -->
-<p class="title hidden" id="title3">Contact</p>
-<div class="center-all hidden" id="center-all3">
-  <div class="section" id="section3">
-    <div class="contentt">
-      <div class="sect2">
-        <form action="https://api.web3forms.com/submit" method="POST">
-          <p class="scrie-ne">Write to Us:</p>
-
-          <!-- Replace with your Access Key -->
-          <input type="hidden" name="access_key" value="049bd191-5a6d-4617-8e77-501a20a2e3c7">
-
-          <!-- Form Inputs. Each input must have a name="" attribute -->
-          <label>Name:</label>
-          <input class="nume" type="text" name="name" required><br>
-          
-          <label>Email:</label><span> </span>
-          <input class="email" type="email" name="email" required>
-          <p>The response will be sent to this email*</p>
-          
-          <div class="msg-label"></div>
-          
-          <label>Message:</label>
-          <textarea name="message" required></textarea>
-
-          <!-- Honeypot Spam Protection -->
-          <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
-
-          <!-- Custom Confirmation / Success Page -->
-          <input type="hidden" name="redirect" value="https://mihaii.com/send">
-
-          <div class="align-submit">
-            <button class="submit" type="submit">Submit Form</button>
-          </div>
-
-        </form>
       </div>
-      <div class="sect1">
-        <p class=asoc>devMihai Contact:</p>
-        <div>
-        <p>Romania</p>
-        </div>
-        <br>
-        <p>Email: <a href="mailto:devmihai.contact@gmail.com" id="emailto">devmihai.contact@gmail.com</a></p>
-        <br>
-        <div class="social-cont">
-          <a href="https://www.youtube.com/channel/UCRqZ_DSDQsGox7sdjchMaxQ">
-            <div class="facebook">
-              <!--facebook-->
-              <svg class="social" viewBox="0 -7 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>Youtube-color</title> <desc>Created with Sketch.</desc> <defs> </defs> <g id="Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"> <g id="Color-" transform="translate(-200.000000, -368.000000)" fill="#CE1312"> <path d="M219.044,391.269916 L219.0425,377.687742 L232.0115,384.502244 L219.044,391.269916 Z M247.52,375.334163 C247.52,375.334163 247.0505,372.003199 245.612,370.536366 C243.7865,368.610299 241.7405,368.601235 240.803,368.489448 C234.086,368 224.0105,368 224.0105,368 L223.9895,368 C223.9895,368 213.914,368 207.197,368.489448 C206.258,368.601235 204.2135,368.610299 202.3865,370.536366 C200.948,372.003199 200.48,375.334163 200.48,375.334163 C200.48,375.334163 200,379.246723 200,383.157773 L200,386.82561 C200,390.73817 200.48,394.64922 200.48,394.64922 C200.48,394.64922 200.948,397.980184 202.3865,399.447016 C204.2135,401.373084 206.612,401.312658 207.68,401.513574 C211.52,401.885191 224,402 224,402 C224,402 234.086,401.984894 240.803,401.495446 C241.7405,401.382148 243.7865,401.373084 245.612,399.447016 C247.0505,397.980184 247.52,394.64922 247.52,394.64922 C247.52,394.64922 248,390.73817 248,386.82561 L248,383.157773 C248,379.246723 247.52,375.334163 247.52,375.334163 L247.52,375.334163 Z" id="Youtube"> </path> </g> </g> </g></svg>
-              <p>devMihai</p>
-            </div>
-          </a>
+    </section>
 
-        </div>
-
+    <!-- ============ MAP ============ -->
+    <section class="map" id="map">
+      <div class="map__head reveal">
+        <span class="kicker">The map</span>
+        <h2>Every site I've <em>built</em></h2>
+        <p>Newest at the top, oldest at the bottom.</p>
       </div>
-    </div>
-  </div>
-</div>
 
-  <!--
-    <br><br><br><br><br><br><br>
-        <p class="p">Official site of dev<span style="color: rgb(184, 13, 184)">Mihai</span></p>
-        <p class="p">In work!</p>
-        <p class="p">Date: 16.06.2025</p><br><br><br><br><br><br><br>-->
+      <div class="map__start reveal"><span>Now</span></div>
 
-    <br><br>
-    <div class="wrapper">
-        <div class="item item1">#devMihai</div>
-        <div class="item item2">#Designer</div>
-        <div class="item item3">#Frontend</div>
-        <div class="item item4">#Developer</div>
-        <div class="item item5">#Backend</div>
-        <div class="item item6">#Freelancer</div>
-        <div class="item item7">#Architect</div>
-        <div class="item item8">#Engineer</div>
-    </div>
+      <div class="map__track" id="track">
+        <svg class="map__svg" id="mapSvg" aria-hidden="true">
+          <defs>
+            <linearGradient id="roadGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
+              <stop offset="0" stop-color="#f472b6"/>
+              <stop offset=".5" stop-color="#8b5cf6"/>
+              <stop offset="1" stop-color="#22d3ee"/>
+            </linearGradient>
+          </defs>
+          <path class="road-bg" id="roadBg"/>
+          <path class="road" id="road"/>
+          <circle class="road-head" id="roadHead" r="6"/>
+        </svg>
 
+        <ol class="stops" id="stops"></ol>
+      </div>
 
-    <script src="action.js" defer></script>
-    <script src="projects.js" defer></script>
-    <script src="animation.js" defer></script>
-    <!--<script src="animation.js" defer></script>-->
-    <footer>
-        <div class="footer">
-            <div class="up-footer">
-                <div class="program-container">
-                    <b>Program:</b>
-                    <div>
-                        <p>Monday - Thursday: 8<sup>00</sup> - 20<sup>00</sup></p>
-                        <p>Friday: 8<sup>00</sup> - 16<sup>00</sup></p>
-                    </div>
-                </div>
-                <div class="contact-footer">
-                    <b>Contact</b>
-                    <p>Email: devmihai.contact@gmail.com</p>
-                </div>
-            </div>
-    
-            <div class="down-footer">
-                <p>©2025 devMihai. All rights reserved.</p>
-    
-            </div>
-        </div>
-    </footer>
+      <div class="map__end reveal"><span>The start · 2025</span></div>
+    </section>
+  </main>
+
+  <nav class="minimap" id="minimap" aria-label="Map stops"></nav>
+
+  <footer class="foot">
+    <span>© 2026 mihaii.com</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
-
-<!--(4, 27, 41)-->
