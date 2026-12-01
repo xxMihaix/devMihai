@@ -1,0 +1,20 @@
+# Allow all standard search engines (Google, Bing, Yahoo, DuckDuckGo)
+User-agent: *
+Allow: /
+
+# Allow AI crawlers to index and fetch site details
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Links to Sitemap and AI Context File
+Sitemap: https://its.mihaii.com/sitemap.xml
+# LLM Context: https://its.mihaii.com/llms.txt
